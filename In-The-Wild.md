@@ -1,6 +1,6 @@
 ### Parsers
 
-- [ObjFW](https://webkeks.org/objfw/) -- A general purpose Objective-C framework which includes [complete JSON5 support built-in](https://github.com/Midar/objfw/blob/master/src/OFString%2BJSONValue.m).
+- [ObjFW](https://webkeks.org/objfw/) -- A general purpose Objective-C framework which includes a [parser with complete JSON5 support](https://github.com/Midar/objfw/blob/master/src/OFString%2BJSONValue.m).
 
 ### Apps
 
