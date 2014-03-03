@@ -3,3 +3,5 @@ Welcome to the JSON5 wiki!
 [[In The Wild]]
 
 [[Where JSON5 could be useful]]
+
+Vim Syntax Support: [json5.vim](https://github.com/GutenYe/json5.vim)
