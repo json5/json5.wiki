@@ -1,5 +1,5 @@
-`JSON5.stringify` produces a String that conforms to the following JSON5 grammar.
-`JSON5.parse` accepts a String that conforms to the JSON5 grammar.
+`JSON5.stringify` produces a String that conforms to the following JSON5
+grammar. `JSON5.parse` accepts a String that conforms to the JSON5 grammar.
 
 
 ## The JSON5 Lexical Grammar
