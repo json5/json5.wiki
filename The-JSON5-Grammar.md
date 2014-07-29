@@ -149,6 +149,28 @@ defined by the JSON5 lexical grammar. The goal symbol of the grammar is
 > *JSON5ElementList* `,` *JSON5Value*
 
 
+## Additional Syntax
+
+Some additional functionality has been planned for JSON5, but due to
+limitations, has not yet been implemented. The following non-normative additions
+may be supported by implementations of `JSON5.parse`, however all
+implementations of `JSON5.stringify` must conform to the normative syntax.
+
+
+### Unicode characters and Unicode escape sequences in member names
+
+ECMAScript allows for certain Unicode characters, and Unicode escape sequences
+representing those characters, to be included in identifiers. The syntax and
+semantics of JSON5 can be extended as follows:
+
+
+#### Syntax
+
+*JSON5Identifier* ::
+
+> [*IdentifierName*][identifier]
+
+
 [json]:        http://json5.org/
 [ecmascript]:  http://ecma-international.org/ecma-262/5.1/
 [sourcechar]:  http://ecma-international.org/ecma-262/5.1/#sec-6
@@ -160,3 +182,4 @@ defined by the JSON5 lexical grammar. The goal symbol of the grammar is
 [boolean]:     http://ecma-international.org/ecma-262/5.1/#sec-7.8.2
 [strnumber]:   http://ecma-international.org/ecma-262/5.1/#sec-9.3.1
 [string]:      http://ecma-international.org/ecma-262/5.1/#sec-7.8.4
+[identifier]:  http://ecma-international.org/ecma-262/5.1/#sec-7.6
