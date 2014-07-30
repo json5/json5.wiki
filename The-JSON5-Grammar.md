@@ -6,12 +6,16 @@ grammar. `JSON5.parse` accepts a String that conforms to the JSON5 grammar.
 
 [JSON5][json] is similar to [ECMAScript][ecmascript] source text in that it
 consists of a sequence of characters conforming to the rules of
-[*SourceCharacter*][sourcechar]. The JSON5 Lexical Grammar defines the tokens that
-make up a JSON5 text similar to the manner that the [ECMAScript lexical
+[*SourceCharacter*][sourcechar]. The JSON5 Lexical Grammar defines the tokens
+that make up a JSON5 text similar to the manner that the [ECMAScript lexical
 grammar][ecmagrammar] defines the tokens of an ECMAScript source test. The JSON5
 lexical grammar shares some productions with the ECMAScript lexical grammar. All
 nonterminal symbols of the grammar that do not begin with the characters "JSON5"
-are defined by productions of the ECMAScript lexical grammar.
+are defined by productions of the ECMAScript lexical grammar, with the following
+exception: when ECMAScript references its [*LineTerminator*][lineterm] and
+[*LineTerminatorSequence*][lineterm] productions, substitute them with the
+*JSON5LineTerminator* and *JSON5LineTerminatorSequence* productions defined
+here, respectively.
 
 
 ### Syntax
@@ -25,6 +29,22 @@ are defined by productions of the ECMAScript lexical grammar.
 > &lt;LF>
 
 > &lt;SP>
+
+
+*JSON5LineTerminator* ::
+
+>  &lt;LF>
+
+>  &lt;CR>
+
+
+*JSON5LineTerminatorSequence* ::
+
+> &lt;LF>
+
+> &lt;CR> [lookahead ∉ &lt;LF> ]
+
+> &lt;CR> &lt;LF>
 
 
 *JSON5Comment* ::
@@ -175,7 +195,7 @@ semantics of JSON5 can be extended as follows:
 [ecmascript]:  http://ecma-international.org/ecma-262/5.1/
 [sourcechar]:  http://ecma-international.org/ecma-262/5.1/#sec-6
 [ecmagrammar]: http://ecma-international.org/ecma-262/5.1/#sec-A.1
-[whitespace]:  http://ecma-international.org/ecma-262/5.1/#sec-7.2
+[lineterm]:    http://ecma-international.org/ecma-262/5.1/#sec-7.3
 [comment]:     http://ecma-international.org/ecma-262/5.1/#sec-7.4
 [digits]:      http://ecma-international.org/ecma-262/5.1/#sec-7.8.3
 [null]:        http://ecma-international.org/ecma-262/5.1/#sec-7.8.1
