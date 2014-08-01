@@ -30,6 +30,10 @@ here, respectively.
 
 > &lt;SP>
 
+> &lt;NBSP>
+
+> &lt;BOM>
+
 
 *JSON5LineTerminator* ::
 
