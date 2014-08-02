@@ -24,10 +24,6 @@ here, respectively.
 
 > &lt;TAB>
 
-> &lt;CR>
-
-> &lt;LF>
-
 > &lt;SP>
 
 > &lt;NBSP>
