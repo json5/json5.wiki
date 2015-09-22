@@ -6,6 +6,7 @@
 - https://pypi.python.org/pypi/json5 -- An implementation for Python
 - https://github.com/yosuke-furukawa/json5 -- An implementation for Go
 
+
 ### Apps
 
-- Add apps (e.g. tools) that use JSON5 here.
+- Craft elaborately sequenced animation timelines using [ProStyle](https://prostyle.io). Write your stories in a declarative JSON5 syntax and _ProStyle_ will generate the web content and scripts that animate it. ([examples](http://codepen.io/garyc/))
