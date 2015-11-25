@@ -7,6 +7,11 @@
 - https://github.com/yosuke-furukawa/json5 -- An implementation for Go
 
 
+### Libraries
+
+- [Babel](https://babeljs.io/) uses JSON5 for its `.babelrc` config file, as of [v5.8.20](https://github.com/babel/babel/blob/master/CHANGELOG.md#5813-5820).
+
+
 ### Apps
 
 - Craft elaborately sequenced animation timelines using [ProStyle](https://prostyle.io). Write your stories in a declarative JSON5 syntax and _ProStyle_ will generate the web content and scripts that animate it. ([examples](http://codepen.io/garyc/))
