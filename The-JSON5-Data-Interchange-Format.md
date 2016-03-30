@@ -7,3 +7,5 @@ For the latest version, visit https://github.com/jordanbtucker/json5-spec/releas
 The JSON5 Grammar specifies the current grammar used by the JavaScript reference implementation in this repository.
 
 This specification specifies the minimum goal of all JSON5 implementations.
+
+The goal is for the JavaScript reference implementation to catch up with the specification, making the Grammar page obsolete.
