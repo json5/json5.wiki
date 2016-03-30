@@ -1,0 +1,1 @@
+For the latest version of the spec, visit https://github.com/jordanbtucker/json5-spec/releases.
