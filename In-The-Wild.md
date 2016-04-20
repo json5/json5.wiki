@@ -5,6 +5,7 @@
 - [json5_parser](https://bitbucket.org/wlandry/json5_parser) -- An enhancement of the [JSON Spirit](http://www.codeproject.com/Articles/20027/JSON-Spirit-A-C-JSON-Parser-Generator-Implemented) C++ parser to understand json5
 - https://pypi.python.org/pypi/json5 -- An implementation for Python
 - https://github.com/yosuke-furukawa/json5 -- An implementation for Go
+- https://github.com/bartoszkopinski/json5 -- An implementation for Ruby
 
 
 ### Libraries
