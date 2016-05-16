@@ -11,6 +11,7 @@
 ### Libraries
 
 - [Babel](https://babeljs.io/) uses JSON5 for its `.babelrc` config file, as of [v5.8.20](https://github.com/babel/babel/blob/master/CHANGELOG.md#5813-5820).
+- [anymarkup](https://github.com/bkabrda/anymarkup) can read JSON5.
 
 
 ### Apps
