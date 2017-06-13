@@ -1,3 +1,5 @@
+### This document is deprecated. For an up to date grammar, see https://github.com/json5/json5-spec
+
 `JSON5.stringify` produces a String that conforms to the following JSON5
 grammar. `JSON5.parse` accepts a String that conforms to the JSON5 grammar.
 
