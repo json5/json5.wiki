@@ -11,7 +11,7 @@
 
 ### Libraries
 
-- [Babel](https://babeljs.io/) uses JSON5 for its `.babelrc` config file, as of [v5.8.20](https://github.com/babel/babel/blob/master/CHANGELOG.md#5813-5820).
+- [Babel](https://babeljs.io/) uses JSON5 for its `.babelrc` config file, as of [v5.8.20](https://github.com/babel/babel/blob/master/.github/CHANGELOG-v5.md#5813-5820).
 - [anymarkup](https://github.com/bkabrda/anymarkup) can read JSON5.
 - [i18next](https://www.i18next.com/)'s [sync-fs-backend](https://www.npmjs.com/package/i18next-sync-fs-backend) and [node-fs-backend](https://github.com/i18next/i18next-node-fs-backend) can both read JSON5.
 
