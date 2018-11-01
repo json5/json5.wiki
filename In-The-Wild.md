@@ -18,3 +18,4 @@
 ### Apps
 
 - Craft elaborately sequenced animation timelines using [ProStyle](https://prostyle.io). Write your stories in a declarative JSON5 syntax and _ProStyle_ will generate the web content and scripts that animate it. ([examples](http://codepen.io/garyc/))
+- A web-based [JSON-to-CSV converter](https://konklone.io/json/). The application is [open source](https://github.com/konklone/json/), and conversion is performed in the browser and data is never uploaded to a server.
