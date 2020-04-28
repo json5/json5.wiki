@@ -9,7 +9,7 @@
 - https://github.com/bartoszkopinski/json5 -- An implementation for Ruby
 - https://github.com/colinodell/json5 -- An implementation for PHP
 - https://github.com/callum-oakley/json5-rs -- An implementation for Rust
-- https://github.com/brimworks/brimworks.java -- An implementation for Java
+- https://github.com/brimworks/json5.java -- An implementation for Java
 
 ### Libraries
 
