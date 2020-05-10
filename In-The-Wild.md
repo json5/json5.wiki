@@ -14,6 +14,8 @@
 ### Libraries
 
 - [Babel](https://babeljs.io/) uses JSON5 for its `.babelrc` config file, as of [v5.8.20](https://github.com/babel/babel/blob/master/.github/CHANGELOG-v5.md#5813-5820).
+- [Next.js](https://nextjs.org/) uses JSON5 for some configuration files? [Code](https://github.com/zeit/next.js/blob/b88f20c90bf4659b8ad5cb2a27956005eac2c7e8/packages/next/lib/find-config.ts#L43-L46)
+- [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/) uses JSON5 for its settings as of [v1.0.0](https://github.com/jupyterlab/jupyterlab/blob/26e6527c80ce11273ada994644b7b070a4a5ddc3/docs/source/getting_started/changelog.rst#settings)
 - [anymarkup](https://github.com/bkabrda/anymarkup) can read JSON5.
 - [i18next](https://www.i18next.com/)'s [sync-fs-backend](https://www.npmjs.com/package/i18next-sync-fs-backend) and [node-fs-backend](https://github.com/i18next/i18next-node-fs-backend) can both read JSON5.
 - [json5format](https://github.com/google/json5format) is a [Rust-based API](https://docs.rs/json5format) plus sample command line tool ([`formatjson5`](https://github.com/google/json5format#formatjson5-command-line-tool)) for reformatting JSON5 documents into a customizable, consistent style (notably, preserving data representation/precision and contextual comments).
