@@ -10,6 +10,7 @@
 - https://github.com/colinodell/json5 -- An implementation for PHP
 - https://github.com/callum-oakley/json5-rs -- An implementation for Rust
 - https://github.com/brimworks/json5.java -- An implementation for Java
+- https://github.com/anjohnson/yajl/tree/json5 -- A version of the [YAJL](https://github.com/lloyd/yajl) JSON parser and generator (written in C) that has been modified to support JSON5.
 
 ### Libraries
 
