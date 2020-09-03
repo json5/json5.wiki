@@ -7,6 +7,7 @@
 - https://pypi.python.org/pypi/json5 -- An implementation for Python
 - https://github.com/yosuke-furukawa/json5 -- An implementation for Go
 - https://github.com/bartoszkopinski/json5 -- An implementation for Ruby
+- https://github.com/taichi-ishitani/rb_json5 -- An implementation for Ruby
 - https://github.com/colinodell/json5 -- An implementation for PHP
 - https://github.com/callum-oakley/json5-rs -- An implementation for Rust
 - https://github.com/brimworks/json5.java -- An implementation for Java
