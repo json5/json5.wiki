@@ -21,6 +21,7 @@
 - [anymarkup](https://github.com/bkabrda/anymarkup) can read JSON5.
 - [i18next](https://www.i18next.com/)'s [sync-fs-backend](https://www.npmjs.com/package/i18next-sync-fs-backend) and [node-fs-backend](https://github.com/i18next/i18next-node-fs-backend) can both read JSON5.
 - [json5format](https://github.com/google/json5format) is a [Rust-based API](https://docs.rs/json5format) plus sample command line tool ([`formatjson5`](https://github.com/google/json5format#formatjson5-command-line-tool)) for reformatting JSON5 documents into a customizable, consistent style (notably, preserving data representation/precision and contextual comments).
+- Apple has added JSON5 related reading options to their [Swift](https://developer.apple.com/documentation/foundation/jsonserialization/readingoptions) and [Objective-C](https://developer.apple.com/documentation/foundation/nsjsonreadingoptions?language=objc) JSON APIs for iOS 15+ Beta and macOS 12+ Beta.
 
 ### Apps
 
