@@ -4,6 +4,7 @@
 - [ObjFW](https://webkeks.org/objfw/) -- A general purpose Objective-C framework which includes a [parser with complete JSON5 support](https://github.com/Midar/objfw/blob/master/src/OFString%2BJSONValue.m) (JSON5 0.2 as of 28.01.2013).
 - [JSON5::Tiny](https://github.com/Mouq/json5) -- A JSON5 [parser](https://github.com/Mouq/json5/blob/master/lib/JSON5/Tiny/Grammar.pm6) and emitter for Perl 6
 - [json5_parser](https://bitbucket.org/wlandry/json5_parser) -- An enhancement of the [JSON Spirit](http://www.codeproject.com/Articles/20027/JSON-Spirit-A-C-JSON-Parser-Generator-Implemented) C++ parser to understand json5
+- [`⎕JSON`](https://help.dyalog.com/latest/#Language/System%20Functions/json.htm) -- A to/from JSON5 converter is a core part of Dyalog APL
 - https://pypi.python.org/pypi/json5 -- An implementation for Python
 - https://github.com/yosuke-furukawa/json5 -- An implementation for Go
 - https://github.com/bartoszkopinski/json5 -- An implementation for Ruby
@@ -17,6 +18,7 @@
 ### Libraries
 
 - [Babel](https://babeljs.io/) uses JSON5 for its `.babelrc` config file, as of [v5.8.20](https://github.com/babel/babel/blob/master/.github/CHANGELOG-v5.md#5813-5820).
+- [Dyalog APL](https://dyalog.com) uses JSON5 for its `.dcfg` config files, as of [v18.0](https://help.dyalog.com/18.0/#RelNotes18.0/Introducing%20Configuration%20Files.htm)
 - [Next.js](https://nextjs.org/) uses JSON5 for some configuration files? [Code](https://github.com/zeit/next.js/blob/b88f20c90bf4659b8ad5cb2a27956005eac2c7e8/packages/next/lib/find-config.ts#L43-L46)
 - [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/) uses JSON5 for its settings as of [v1.0.0](https://github.com/jupyterlab/jupyterlab/blob/26e6527c80ce11273ada994644b7b070a4a5ddc3/docs/source/getting_started/changelog.rst#settings)
 - [anymarkup](https://github.com/bkabrda/anymarkup) can read JSON5.
