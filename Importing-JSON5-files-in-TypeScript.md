@@ -30,7 +30,7 @@ Here's an example of using quicktype and the JSON5 CLI to generate a `.d.ts` for
 
 ```bash
 # convert config.json5 to JSON and pipe it to quicktype to generate config.json5.d.ts
-cat config.json5 | npx json5 | npx quicktype --lang ts --top-level Config --just-types --out config.json5.d.ts
+npx json5 config.json5 | npx quicktype --lang ts --top-level Config --just-types --out config.json5.d.ts
 
 # add const declaration and default export since quicktype doesn't do this
 echo 'declare const config: Config;' >> config.json5.d.ts
