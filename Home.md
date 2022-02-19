@@ -8,4 +8,4 @@ Welcome to the JSON5 wiki!
 
 [[The JSON5 Grammar]]
 
-Vim Syntax Support: [json5.vim](https://github.com/GutenYe/json5.vim)
+[[Using JSON5 with TypeScript]]
