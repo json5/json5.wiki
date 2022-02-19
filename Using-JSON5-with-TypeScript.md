@@ -78,7 +78,7 @@ const config = await loadJSON5<Config>('config.json5')
 
 ## Importing JSON5 documents as modules
 
-**IMPORTANT:** This feature is deprecated since it uses the deprecated [`require.extensions`](https://nodejs.org/dist/latest-v17.x/docs/api/modules.html#requireextensions) Node.js feature and does not work when using [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules). Instead, it is recommended to load the JSON5 document text as a string and then use the `parse` function from the json5 package.
+**IMPORTANT:** This feature is deprecated since it uses the deprecated [`require.extensions`](https://nodejs.org/dist/latest-v17.x/docs/api/modules.html#requireextensions) Node.js feature and does not work when using [JavaScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules). Instead, it is recommended to load the JSON5 document as a string and then use the `parse` function from the json5 package.
 
 While importing *JSON* documents as modules is supported natively in Node.js (via `require`), TypeScript (via the `--resolveJsonModule` flag), and potentially ECMAScript (via the [JSON modules](https://github.com/tc39/proposal-json-modules) proposal), there is no native support for importing *JSON5* documents.
 
