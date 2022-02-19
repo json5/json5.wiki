@@ -121,7 +121,7 @@ import config from './config.json5'
 As previously mentioned, there are tools, like quicktype, for generating TypeScript declaration files from JSON documents. quicktype will generate the interfaces for a JSON document, and by extension a JSON5 document, but it will not include the necessary `const` and `export default` statements. The following example uses quicktype to generate a TypeScript declaration file and then adds the missing statements.
 
 ```bash
-npx json5 config.json5 | npx quicktype --lang ts --top-level Config --just-types --out config.d.ts
+npx json5 config.json5 | npx quicktype --lang ts --top-level Config --just-types --out config.json5.d.ts
 echo 'const config: Config;' >> config.json5.d.ts
 echo 'export default config;' >> config.json5.d.ts
 ```
