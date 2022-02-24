@@ -1,7 +1,8 @@
 ### Parsers
 
-- [jju](https://github.com/rlidwka/jju) -- A set of utilities to work with JSON / JSON5 documents.
-- [ObjFW](https://webkeks.org/objfw/) -- A general purpose Objective-C framework which includes a [parser with complete JSON5 support](https://github.com/Midar/objfw/blob/master/src/OFString%2BJSONValue.m) (JSON5 0.2 as of 28.01.2013).
+- [jju](https://github.com/rlidwka/jju) -- A set of utilities to work with JSON / JSON5 documents
+- [golden-fleece](https://github.com/Rich-Harris/golden-fleece) -- Parse and manipulate JSON5 strings
+- [ObjFW](https://webkeks.org/objfw/) -- A general purpose Objective-C framework which includes a [parser with complete JSON5 support](https://github.com/Midar/objfw/blob/master/src/OFString%2BJSONValue.m) (JSON5 0.2 as of 28.01.2013)
 - [JSON5::Tiny](https://github.com/Mouq/json5) -- A JSON5 [parser](https://github.com/Mouq/json5/blob/master/lib/JSON5/Tiny/Grammar.pm6) and emitter for Perl 6
 - [json5_parser](https://bitbucket.org/wlandry/json5_parser) -- An enhancement of the [JSON Spirit](http://www.codeproject.com/Articles/20027/JSON-Spirit-A-C-JSON-Parser-Generator-Implemented) C++ parser to understand json5
 - [`⎕JSON`](https://help.dyalog.com/latest/#Language/System%20Functions/json.htm) -- A to/from JSON5 converter is a core part of Dyalog APL
