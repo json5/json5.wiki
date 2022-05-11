@@ -7,6 +7,7 @@
 - [json5_parser](https://bitbucket.org/wlandry/json5_parser) -- An enhancement of the [JSON Spirit](http://www.codeproject.com/Articles/20027/JSON-Spirit-A-C-JSON-Parser-Generator-Implemented) C++ parser to understand json5
 - [`⎕JSON`](https://help.dyalog.com/latest/#Language/System%20Functions/json.htm) -- A to/from JSON5 converter is a core part of Dyalog APL
 - https://pypi.python.org/pypi/json5 -- An implementation for Python
+- https://pypi.org/project/json-five/ -- An alternative implementation for Python
 - https://github.com/yosuke-furukawa/json5 -- An implementation for Go
 - https://github.com/bartoszkopinski/json5 -- An implementation for Ruby
 - https://github.com/taichi-ishitani/rb_json5 -- An implementation for Ruby
