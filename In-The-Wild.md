@@ -34,6 +34,7 @@
 - Chromium uses JSON5 for internal configs, e.g. [`runtime_enabled_features.json5`](https://cs.chromium.org/chromium/src/third_party/blink/renderer/platform/runtime_enabled_features.json5).
 - Craft elaborately sequenced animation timelines using [ProStyle](https://prostyle.io). Write your stories in a declarative JSON5 syntax and _ProStyle_ will generate the web content and scripts that animate it. ([examples](http://codepen.io/garyc/))
 - A web-based [JSON-to-CSV converter](https://konklone.io/json/). The application is [open source](https://github.com/konklone/json/), and conversion is performed in the browser and data is never uploaded to a server.
+- WebStorm natively supports [JSON5](https://www.jetbrains.com/help/webstorm/json.html).
 
 ### Other
 
