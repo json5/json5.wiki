@@ -65,7 +65,7 @@ export interface Config {
 
 ```ts
 import {readFile} from 'fs/promises'
-import JSON5 from 'json5'
+import JSON5 from 'json5/dist'
 import type {Config} from './config'
 
 async function loadJSON5<T>(filename: string): Promise<T> {
