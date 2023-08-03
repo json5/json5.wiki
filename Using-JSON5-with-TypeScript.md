@@ -8,7 +8,7 @@ The recommended way to load data from a JSON5 document is to use the `parse` fun
 
 ```ts
 import {readFile} from 'fs/promises'
-import JSON5 from 'json5'
+import JSON5 from 'json5/dist'
 
 async function loadJSON5(filename: string) {
   const json5 = await readFile(filename, 'utf8')
