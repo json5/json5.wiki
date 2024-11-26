@@ -1,6 +1,6 @@
 Welcome to the JSON5 wiki!
 
-[[In The Wild]]
+[[In the Wild]]
 
 [[Where JSON5 could be useful]]
 
